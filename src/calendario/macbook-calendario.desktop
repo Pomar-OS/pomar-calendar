@@ -1,0 +1,27 @@
+[Desktop Entry]
+Type=Application
+Name=Calendário
+Name[en]=Calendar
+GenericName=Agenda
+Comment=Eventos por dia, semana, mês e ano, com feriados do Brasil e alertas
+Exec=macbook-calendario %f
+Icon=macbook-calendario
+Terminal=false
+Categories=Office;Calendar;Qt;
+MimeType=text/calendar;
+Keywords=calendário;calendar;agenda;evento;compromisso;feriado;ics;google;
+StartupWMClass=macbook-calendario
+StartupNotify=true
+Actions=novo;hoje;semana;
+
+[Desktop Action novo]
+Name=Novo Evento
+Exec=macbook-calendario --novo
+
+[Desktop Action hoje]
+Name=Hoje
+Exec=macbook-calendario --dia
+
+[Desktop Action semana]
+Name=Semana
+Exec=macbook-calendario --semana

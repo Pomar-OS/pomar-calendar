@@ -45,7 +45,7 @@ novo `calendario_mostra_os_eventos_do_app` (usa a pasta `calendario/` ao lado, o
 servidor 21/22 (a falha é a antiga "monitor ve notify num barramento particular", falta `dbus.mainloop.pyqt5`
 no servidor); VM 22/22.
 
-## 3. Dock e Colheita (fora desta pasta; não editei)
+## 3. Dock e Apps (fora desta pasta; não editei)
 
 Proposta: na Dock padrão (`70-usuario.sh`, linha do `for a in arquivos macbook-launchpad ...`), o Calendário logo
 depois de `macbook-notas`, como no Mac (Notas, Lembretes e Calendário juntos):

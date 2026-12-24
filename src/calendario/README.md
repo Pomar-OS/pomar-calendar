@@ -19,7 +19,7 @@ O Calendário do macOS, feito para o Pomar OS (PyQt5). Binários: `macbook-calen
   Finados, Proclamação da República, Consciência Negra (desde 2024), vésperas de Natal e Ano-Novo e Natal.
 - **Buscar (⌘F)** no título, local e notas (sem acento); Enter ou clique vai ao evento.
 - **Importar (⇧⌘I) e Exportar** `.ics`: o arquivo do Google Agenda (Configurações ▸ Importar e exportar) entra
-  como um calendário com o nome dele; reimportar substitui pelo UID, sem duplicar. Abrir um `.ics` no Celeiro
+  como um calendário com o nome dele; reimportar substitui pelo UID, sem duplicar. Abrir um `.ics` nos Arquivos
   também importa (text/calendar).
 - **Alertas** pelo `macbook-calendario-avisos` (systemd --user, ligado para todos): dorme até o próximo alerta
   (no máximo 60 s), acorda quando os arquivos mudam e notifica pelo org.freedesktop.Notifications com

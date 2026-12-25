@@ -14,6 +14,10 @@ for _p in (AQUI, '/usr/local/share/pomar/calendario'):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 import calendario_dados as D          # noqa: E402
+try:
+    import som                        # comum/som.py: sons do sistema (Ajustes ▸ Som)
+except ImportError:
+    som = None
 
 from PyQt5.QtCore import QCoreApplication, QFileSystemWatcher, QMetaType, QObject, QProcess, QTimer, pyqtSlot  # noqa
 from PyQt5.QtDBus import QDBusArgument, QDBusConnection, QDBusInterface, QDBusMessage  # noqa: E402
@@ -58,6 +62,8 @@ class Avisos(QObject):
 
     def notificar(self, o, quando):
         titulo, corpo = D.texto_alerta(o)
+        if som is not None:     # o som do alerta do evento (respeita o Não Perturbe)
+            som.tocar('reminder-due', notificacao=True)
         rid = QDBusArgument()
         rid.add(0, QMetaType.UInt)
         dicas = {'desktop-entry': 'macbook-calendario', 'category': 'x-calendar'}
